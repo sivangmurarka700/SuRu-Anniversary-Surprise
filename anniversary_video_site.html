@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A Special Surprise ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:Poppins, sans-serif;
+    background:linear-gradient(135deg,#fff0f3,#ffe5ec);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#333;
+  }
+  .card{
+    max-width:900px;
+    width:92%;
+    background:white;
+    border-radius:24px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.12);
+    padding:32px 28px 40px;
+    text-align:center;
+    animation:fade 1.2s ease;
+  }
+  @keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+  h1{
+    font-family:"Playfair Display",serif;
+    font-size:2.3rem;
+    margin-bottom:8px;
+  }
+  .subtitle{opacity:.7;margin-bottom:24px}
+  .video-wrap{
+    position:relative;
+    padding-bottom:56.25%;
+    height:0;
+    overflow:hidden;
+    border-radius:18px;
+    box-shadow:0 12px 30px rgba(0,0,0,.18);
+  }
+  .video-wrap iframe{
+    position:absolute;
+    top:0;left:0;width:100%;height:100%;border:0;
+  }
+  .note{
+    margin-top:26px;
+    font-size:1.05rem;
+    line-height:1.6;
+  }
+  .heart{font-size:1.4rem}
+  footer{margin-top:28px;opacity:.55;font-size:.85rem}
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>For Someone Very Special 💌</h1>
+    <p class="subtitle">Scan kiya hai toh dekhna toh banta hai…</p>
+
+    <!-- IMPORTANT: Replace FILE_ID below with your Google Drive file id -->
+    <!-- Example link: https://drive.google.com/file/d/1AbCDeFgHijKLMnoPqRstuVWxyz/view -->
+    <!-- Only keep the part after /d/ and before /view -->
+
+    <div class="video-wrap">
+      <iframe src="https://drive.google.com/file/d/1Dz-Q55UV19lxuIJM4Z5SXAOmHgfacv_k/preview" allow="autoplay"></iframe>
+    </div>
+
+    <p class="note">
+      Kuch cheezein words mein nahi bol paate…<br>
+      isliye yeh chhota sa surprise banaya ❤️
+    </p>
+
+    <footer>Made with love</footer>
+  </div>
+</body>
+</html>
